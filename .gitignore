@@ -15,3 +15,5 @@ logs/*_sweep_*/
 logs/sweeps/*.zip
 
 .DS_Store
+config.bat
+node_modules

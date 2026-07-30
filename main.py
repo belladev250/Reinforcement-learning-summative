@@ -13,6 +13,7 @@ Usage:
     uv run main.py --algo ppo          # train just one
 """
 
+import utils.session
 import argparse
 
 from training.dqn_training import train_dqn
